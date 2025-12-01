@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    text-align: center;
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 30px;
+}
+.p{
+    text-align: justify;
+    margin: 30px;
+}
+p{
+    text-align: justify;
+    margin: 30px;
+}
+button{
+    align-items: flex-end;
+    border-radius: 10px;
+    border: 0;
+    background-color: aliceblue;
+    width: 20vw;
+    height: 50px;
+    color: black;
+    font-size: 30px;
+    cursor: pointer;
+}
+button:hover{
+background-color: aquamarine;
+width: 300px;
+}
+li{
+    list-style: none;
+    text-align: justify;
+}
+figcaption{
+    font-size: 22px;
+}
